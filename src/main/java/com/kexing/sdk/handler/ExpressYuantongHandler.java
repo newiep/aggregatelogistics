@@ -193,6 +193,17 @@ public class ExpressYuantongHandler implements ExpressHandler {
     }
 
     /**
+     * 打印面单.
+     *
+     * @param orderResult 下单返回结果
+     * @return 面单文件链接等
+     */
+    @Override
+    public ExpressResponse<OrderResult> printOrder(OrderResult orderResult) {
+        return ExpressResponse.failed(CommonConstant.NO_SOPPORT);
+    }
+
+    /**
      * 获取当前快递公司编码.
      *
      * @return 快递公司编码

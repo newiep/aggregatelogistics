@@ -19,5 +19,4 @@ public class WaybillNoInfo {
      * 运单号.
      */
     private String waybillNo;
-
 }

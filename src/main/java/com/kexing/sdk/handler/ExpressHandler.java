@@ -42,6 +42,14 @@ public interface ExpressHandler {
     ExpressResponse<OrderResult> createOrder(CreateOrderParam createOrderParam);
 
     /**
+     * 打印面单.
+     *
+     * @param orderResult 下单结果
+     * @return 面单文件
+     */
+    ExpressResponse<OrderResult> printOrder(OrderResult orderResult);
+
+    /**
      * 获取当前快递公司编码.
      *
      * @return 快递公司编码

@@ -80,14 +80,24 @@ public class ExpressConfig {
         /**
          * 顺丰.
          *
+         * @param shunfengConfig ShunfengConfig
+         * @return Builder
+         */
+        public Builder shunfengConfig(ShunfengConfig shunfengConfig) {
+            this.shunfengConfig = shunfengConfig;
+            return this;
+        }
+
+        /**
+         * 顺丰.
+         *
          * @param partnerId partnerId
-         * @param requestId requestId
          * @param checkWord checkWord
          * @return Builder
          */
-        public Builder shunfengConfig(String partnerId, String requestId, String checkWord) {
+        public Builder shunfengConfig(String partnerId, String checkWord) {
             this.shunfengConfig =
-                ShunfengConfig.builder().partnerId(partnerId).requestId(requestId)
+                ShunfengConfig.builder().partnerId(partnerId)
                     .checkWord(checkWord)
                     .build();
             return this;
@@ -97,16 +107,26 @@ public class ExpressConfig {
          * 顺丰.
          *
          * @param partnerId partnerId
-         * @param requestId requestId
          * @param isProduct isProduct
          * @return Builder
          */
-        public Builder shunfengConfig(String partnerId, String requestId, String checkWord,
+        public Builder shunfengConfig(String partnerId, String checkWord,
                                       int isProduct) {
             this.shunfengConfig =
-                ShunfengConfig.builder().partnerId(partnerId).requestId(requestId)
+                ShunfengConfig.builder().partnerId(partnerId)
                     .checkWord(checkWord)
                     .isProduct(isProduct).build();
+            return this;
+        }
+
+        /**
+         * 申通.
+         *
+         * @param shentongConfig    shentongConfig
+         * @return Builder
+         */
+        public Builder shentongConfig(ShentongConfig shentongConfig) {
+            this.shentongConfig = shentongConfig;
             return this;
         }
 

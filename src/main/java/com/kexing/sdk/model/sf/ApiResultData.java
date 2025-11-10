@@ -22,9 +22,20 @@ public class ApiResultData {
      * 错误信息.
      */
     private String errorMsg;
+
+    /**
+     * 错误信息2.
+     */
+    private String errorMessage;
+
     /**
      * 查询信息.
      */
     private MsgData msgData;
+
+    /**
+     * 面单返回值
+     */
+    private Obj obj;
 
 }

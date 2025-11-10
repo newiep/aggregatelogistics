@@ -105,7 +105,7 @@ public class ExpressHandlers {
      * @return current express handlers
      */
     public ExpressHandlers addLogisticsHandlers(Collection<ExpressHandler> expressHandlers) {
-        if (expressHandlers != null && expressHandlers.size() > 0) {
+        if (expressHandlers != null && !expressHandlers.isEmpty()) {
             for (ExpressHandler handler : expressHandlers) {
                 if (this.expressHandlers.containsKey(handler.getExpressCompanyCode())) {
                     System.out.println("Same express company code implements must be unique");
@@ -127,5 +127,15 @@ public class ExpressHandlers {
             expressHandlers.get(ExpressCompanyCodeEnum.STO.getValue()));
         Assert.notNull(handler, "不支持的快递公司！");
         return handler;
+    }
+
+    /**
+     * 打印面单.
+     *
+     * @param orderResult  下订单返回结果
+     * @return 快递单号等信息
+     */
+    public ExpressResponse<OrderResult> printOrder(OrderResult orderResult) {
+        return getSupportedCode(orderResult.getExpressCode()).printOrder(orderResult);
     }
 }

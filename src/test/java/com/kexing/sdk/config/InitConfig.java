@@ -18,7 +18,6 @@ public class InitConfig {
             && bundle.containsKey("express.sf.checkWord") &&
             bundle.containsKey("express.sf.isProduct")) {
             configBuild.shunfengConfig(bundle.getString("express.sf.partnerID"),
-                bundle.getString("express.sf.requestID"),
                 bundle.getString("express.sf.checkWord"),
                 Integer.parseInt(bundle.getString("express.sf.isProduct")));
         }
