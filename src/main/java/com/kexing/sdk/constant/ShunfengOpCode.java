@@ -40,7 +40,7 @@ public interface ShunfengOpCode {
      */
     String SIGNED = "80";
     /**
-     * 在官网"运单资料&签收图",可查看签收人信.
+     * 在官网"运单资料、签收图",可查看签收人信.
      */
     String VIEW = "8000";
     /**

@@ -262,11 +262,16 @@ public class ExpressShunfengHandler implements ExpressHandler {
         // 主运单号
         orderResult.setExpressNo(waybillNoInfoList.get(0).getWaybillNo());
 
+        List<String> branchBillNos = new ArrayList<>();
         // 分支运单号（从 offset = 1 开始）
-        List<String> branchBillNos = waybillNoInfoList.stream()
-                .skip(1)
-                .map(WaybillNoInfo::getWaybillNo)
-                .collect(Collectors.toList());
+        for (WaybillNoInfo waybillNoInfo: waybillNoInfoList) {
+            if (waybillNoInfo.getWaybillType() == 2) {
+                branchBillNos.add(waybillNoInfo.getWaybillNo());
+            } else if (waybillNoInfo.getWaybillType() == 3) {
+                //暂时认为签回单最多只有一张
+                orderResult.setSignBackNo(waybillNoInfo.getWaybillNo());
+            }
+        }
 
         orderResult.setBranchBillNo(branchBillNos);
 

@@ -36,6 +36,11 @@ public class OrderResult implements Serializable {
     private List<String> branchBillNo;
 
     /**
+     * 签回单号
+     */
+    private String signBackNo;
+
+    /**
      * 面单列表
      */
     private List<Label> labelList;

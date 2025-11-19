@@ -90,12 +90,10 @@ public class ExpressHandlers {
      * 创建订单.
      *
      * @param createOrderParam   下单参数，主要包含物品信息、收件人信息、寄件人信息等
-     * @param expressCompanyCode 快递公司编码
      * @return 快递单号等信息
      */
-    public ExpressResponse<OrderResult> createOrder(CreateOrderParam createOrderParam,
-                                                    String expressCompanyCode) {
-        return getSupportedCode(expressCompanyCode).createOrder(createOrderParam);
+    public ExpressResponse<OrderResult> createOrder(CreateOrderParam createOrderParam) {
+        return getSupportedCode(createOrderParam.getExpressCompanyNo()).createOrder(createOrderParam);
     }
 
     /**

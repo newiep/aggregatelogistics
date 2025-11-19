@@ -1,7 +1,10 @@
 package com.kexing.sdk.model;
 
 import java.io.Serializable;
+
+import com.kexing.sdk.enums.ExpressEnum;
 import lombok.Data;
+import lombok.EqualsAndHashCode;
 
 /**
  * 下单参数.
@@ -10,7 +13,8 @@ import lombok.Data;
  * @since 0.0.1
  */
 @Data
-public class CreateOrderParam implements Serializable {
+@EqualsAndHashCode(callSuper = true)
+public class CreateOrderParam extends BaseParam implements Serializable {
 
     private static final long serialVersionUID = 1L;
 

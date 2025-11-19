@@ -19,11 +19,11 @@ public class PrintFile {
 
     private String waybillNo;
 
-    private String seqNo;
+    private Integer seqNo;
 
     private String areaNo;
 
-    private String pageNo;
+    private Integer pageNo;
 
     private String pageCount;
 
